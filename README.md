@@ -1,0 +1,2 @@
+# simplemodule-rs
+Python script
